@@ -1,0 +1,69 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+@layer base {
+  html {
+    background-color: var(--bg-deep-navy);
+    color: var(--text-soft-white);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at 15% 10%, rgba(53, 217, 255, 0.08), transparent 38%),
+      radial-gradient(circle at 85% 20%, rgba(16, 42, 64, 0.85), transparent 45%),
+      var(--bg-deep-navy);
+    color: var(--text-soft-white);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: rgba(53, 217, 255, 0.28);
+    color: var(--text-soft-white);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+.glass-panel {
+  background: linear-gradient(145deg, rgba(16, 42, 64, 0.72), rgba(7, 21, 34, 0.88));
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.cyan-glow {
+  box-shadow: var(--glow-cyan);
+}
+
+.cyan-text-glow {
+  text-shadow: 0 0 22px rgba(53, 217, 255, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

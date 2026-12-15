@@ -1,0 +1,23 @@
+:root {
+  /* Core Palette */
+  --bg-deep-navy: #071522;
+  --bg-midnight: #102a40;
+  --bg-surface: rgba(16, 42, 64, 0.55);
+  --bg-surface-elevated: rgba(16, 42, 64, 0.8);
+
+  --accent-cyan: #35d9ff;
+  --accent-ice: #9befff;
+  --text-soft-white: #f5f8fc;
+  --text-muted: #8fa6b9;
+
+  --border-subtle: rgba(155, 239, 255, 0.14);
+  --border-cyan: rgba(53, 217, 255, 0.42);
+  --glow-cyan: 0 0 24px rgba(53, 217, 255, 0.28);
+  --glow-cyan-soft: 0 0 40px rgba(53, 217, 255, 0.14);
+
+  /* Typography */
+  --font-display: 'Syne', sans-serif;
+  --font-editorial: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
